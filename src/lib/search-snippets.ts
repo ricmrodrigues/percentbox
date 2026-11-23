@@ -14,9 +14,9 @@ export interface SearchSnippet {
 }
 
 export const HOME_SNIPPET: SearchSnippet = {
-  title: "Percentage Calculator: What Is X% of Y? | PercentBox",
+  title: "Percentage Calculator — Free Online % Calculator | PercentBox",
   description:
-    "What is 20% of 150? 30. Also X is what % of Y, % increase, decrease and change, tip and discount, with the working shown. Free, no signup.",
+    "Free percentage calculator online. What is X% of Y, percentage increase & decrease, tip calculator, and discount calculator. Instant results, mobile-friendly, no signup.",
 };
 
 /** Keyed by tool slug. Tools not listed fall back to their own title/description. */
