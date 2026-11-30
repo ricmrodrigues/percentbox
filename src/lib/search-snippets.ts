@@ -42,9 +42,9 @@ export const TOOL_SNIPPETS: Record<string, SearchSnippet> = {
       "Percent change = (new − old) ÷ |old| × 100. From 8 to 10 is +25%; from 50 to 40 is −20%. Working shown. Free, no signup.",
   },
   "discount-calculator": {
-    title: "Discount Calculator: 30% Off $49.99 = $34.99 | PercentBox",
+    title: "Discount Calculator: 30% Off $50 = $35 | PercentBox",
     description:
-      "Sale price = price × (1 − discount ÷ 100). 30% off $49.99 is $34.99 and you save $15.00. Works for any price and %. Free, no signup.",
+      "30% off $50 = $35, saving $15. Find the sale price and amount saved, including stacked discounts (20% then 10% off is 28%, not 30%). Free, no signup.",
   },
   "tip-calculator": {
     title: "Tip Calculator: Tip, Total & Split per Person | PercentBox",

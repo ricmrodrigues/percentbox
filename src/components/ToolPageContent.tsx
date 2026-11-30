@@ -63,6 +63,9 @@ function guidesFor(editorial: ToolEditorial) {
 const RATE_LINK_TOOLS = new Set([
   "what-is-x-percent-of-y",
   "percentage-calculator",
+  "percentage-increase-calculator",
+  "percentage-decrease-calculator",
+  "percentage-change-calculator",
   "discount-calculator",
 ]);
 
@@ -369,7 +372,7 @@ export function ToolPageContent({ tool }: { tool: ToolPage }) {
         </section>
       )}
 
-      {RATE_LINK_TOOLS.has(tool.slug) && <RateLinks heading="Tables for common rates" />}
+      {RATE_LINK_TOOLS.has(tool.slug) && <RateLinks heading="Common percentages" />}
 
       <RelatedTools currentSlug={tool.slug} />
     </div>

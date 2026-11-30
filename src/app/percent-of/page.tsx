@@ -12,6 +12,7 @@ import {
   rateRow,
 } from "@/content/rates";
 import { RATE_SLUGS, ratePath } from "@/lib/rates";
+import { RateLinks } from "@/components/RateLinks";
 import { RATE_INDEX_SNIPPET } from "@/lib/search-snippets";
 import { absoluteUrl, breadcrumbJsonLd } from "@/lib/seo";
 
@@ -129,6 +130,8 @@ export default function PercentOfIndex() {
               .
             </p>
           </section>
+
+          <RateLinks showIndexLink={false} />
         </div>
       </main>
       <Footer />

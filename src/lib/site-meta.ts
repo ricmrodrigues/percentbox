@@ -4,7 +4,7 @@ export const SITE_LAST_UPDATED = "2026-10-07";
 
 /** Sitemap lastmod for static pages whose HTML changed after SITE_LAST_UPDATED. */
 export const PAGE_UPDATED: Record<string, string> = {
-  "/": "2026-11-13", // percent-of table links in the sidebar
+  "/": "2026-11-30", // common-percentages links in the sidebar
   "/guides": "2026-11-13", // new word-problems guide listed
   "/changelog": "2026-11-13",
 };
@@ -14,9 +14,12 @@ export function pageUpdated(path: string): string {
 
 /** Per-tool "last reviewed" date shown under the H1. */
 export const TOOL_UPDATED: Record<string, string> = {
-  "percentage-increase-calculator": "2026-11-13",
-  "percentage-decrease-calculator": "2026-11-13",
-  "percentage-change-calculator": "2026-11-13",
+  "percentage-increase-calculator": "2026-11-30",
+  "percentage-decrease-calculator": "2026-11-30",
+  "percentage-change-calculator": "2026-11-30",
+  "discount-calculator": "2026-11-30",
+  "what-is-x-percent-of-y": "2026-11-30",
+  "percentage-calculator": "2026-11-30",
   "vat-calculator": "2026-11-13",
 };
 export function toolUpdated(slug: string): string {

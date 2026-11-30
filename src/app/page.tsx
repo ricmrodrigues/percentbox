@@ -165,7 +165,7 @@ export default function Home() {
 
               <PopularCalculations />
 
-              <RateLinks heading="Percent of a number" compact />
+              <RateLinks heading="Common percentages" compact />
 
               <nav
                 aria-label="Calculator tools"
