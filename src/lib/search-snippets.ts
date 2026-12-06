@@ -81,9 +81,9 @@ export const GUIDE_SNIPPETS: Record<string, SearchSnippet> = {
       "12 worked problems: a bill up 15% (220,000 → 253,000), % change from 8 to 10 (25%), a 22% tip on $64 ($14.08), working backwards. Free, no signup.",
   },
   "how-to-calculate-a-tip": {
-    title: "How to Calculate a Tip: 15%, 18%, 20% Examples | PercentBox",
+    title: "How to Calculate a Tip: 20% of $50 = $10 | PercentBox",
     description:
-      "Tip = bill × rate ÷ 100: 18% of 64.50 is 11.61, total 76.11. A 15–20% table, pre-tax vs after-tax, and splitting the bill. Free, no signup.",
+      "20% tip on $50 = $10: move the decimal for 10% ($5), then double it. 15% is $7.50 (10% plus half), 18% is $9. Free, no signup.",
   },
   "how-to-calculate-discounts": {
     title: "How to Calculate Discounts: Sale Price & Savings | PercentBox",
